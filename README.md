@@ -14,6 +14,9 @@ Descarga de la sede de la AEAT los libros del SII de varias sociedades con su ce
 **[Boardroom XLSX](https://github.com/alvarovillasclaras/boardroom-xlsx)** · Python · Claude skill\
 Plugin para Claude que audita libros de Excel (22 patrones de "mal diseño", puntuación 0–100) y genera una copia con estilo corporativo sobrio, sin tocar valores ni fórmulas. Pensado para informes financieros, previsiones de caja, presupuestos y documentación para consejo.
 
+**[IA Diaria](https://github.com/alvarovillasclaras/ai-daily-newsletter)** · TypeScript · agente de IA\
+Newsletter diaria de IA en español que se ejecuta sola cada mañana: recoge noticias, notas de versión, repositorios en tendencia y papers de seis tipos de fuentes; Claude selecciona y redacta el resumen, y el código lo valida antes de enviarlo por correo. Diseñada contra la inyección de instrucciones: el agente trata el contenido externo como datos no fiables y no puede tocar la lista de destinatarios.
+
 **[Tokens-Metric](https://github.com/alvarovillasclaras/Tokens-Metric)** · JavaScript\
 Medidor en tiempo real del consumo de tokens y coste estimado de Claude Code y Codex CLI, en terminal y como línea de estado. Lee los registros locales: sin llamadas a API ni telemetría.
 
@@ -29,7 +32,7 @@ Medidor en tiempo real del consumo de tokens y coste estimado de Claude Code y C
 
 #### Herramientas
 
-Python · PowerShell · SQL · VBA · Excel avanzado · Power BI · Oracle NetSuite · SAP · Claude Code / MCP · Git · GitHub Actions
+Python · TypeScript · PowerShell · SQL · VBA · Excel avanzado · Power BI · Oracle NetSuite · SAP · Claude Code / MCP · Git · GitHub Actions
 
 ---
 
