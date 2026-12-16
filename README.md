@@ -33,4 +33,4 @@ Python · PowerShell · SQL · VBA · Excel avanzado · Power BI · Oracle NetSu
 
 ---
 
-📍 Madrid · 📫 [LinkedIn](https://www.linkedin.com/in/%C3%A1lvaro-villasclaras-cerezo-2a319468/) · [alvice89@gmail.com](mailto:alvice89@gmail.com)
+📍 Madrid · 💼 [LinkedIn](https://www.linkedin.com/in/%C3%A1lvaro-villasclaras-cerezo-2a319468/)
